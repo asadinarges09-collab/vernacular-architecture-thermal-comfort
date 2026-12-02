@@ -1,6 +1,6 @@
 # Parametric analysis of passive strategies of the climate-responsive vernacular architecture on thermal environment in steppe climate of Iran
 
-This repository contains the scripts, data processing workflows, and visualization codes used to generate the figure  presented in the following research paper. All scripts and data processing workflows for Evaluating AgERA5 Vs Meteonrm were developed and written by **Narges Asadi-Rahim Beygi**.
+This repository contains the scripts, data processing workflows, and visualization codes used in this research paper. Specifically, **Narges Asadi-Rahim Beygi** developed the data validation section, wrote the underlying codes, and generated **Figure 6** of the paper.
 
 ## 📄 Paper Reference
 * **Authors:** Reza SerAli, Hanieh Gholami, Maryam Talaei, Jafar Taheri, Narges Asadi-Rahim Beygi, Abbas Mofidi
